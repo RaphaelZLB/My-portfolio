@@ -16,3 +16,13 @@ Note: This will impact Vite dev & build performances.
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Deploying to GitHub Pages
+
+To deploy your portfolio to GitHub Pages, you can:
+
+1-Push to a branch you're working on
+2-Push to the main branch (dont touch gh-pages branch, it's used for deploying to GitHub Pages)
+3-npm run deploy
+4-Wait for the build to complete
+5-View your portfolio at https://RaphaelZLB.github.io/portfolio
