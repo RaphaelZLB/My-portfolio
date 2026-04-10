@@ -1,7 +1,8 @@
 {
   "name": "https://RaphaelZLB.github.io/portfolio",
+  "homepage": "https://RaphaelZLB.github.io/portfolio",
   "private": true,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "type": "module",
   "scripts": {
     "dev": "vite",
