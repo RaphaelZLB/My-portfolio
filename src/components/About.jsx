@@ -5,8 +5,8 @@ function About() {
   // This is just data - we could also receive this as props from parent component
   const aboutInfo = {
     name: 'Raphael',
-    title: 'Mobile Developer',
-    description: 'Passionate about creating beautiful, user-friendly mobile applications. I love turning complex problems into simple, elegant solutions between your fingers and the screen.',
+    title: 'Full Stack & Mobile Developer',
+    description: 'Passionate about creating beautiful, user-friendly mobile and web applications. I love turning complex problems into simple, elegant solutions, whether it\'s a responsive web platform or a seamless mobile experience.',
     location: 'Lebanon, Beirut',
     email: 'raphaelgziade@gmail.com'
   }
@@ -39,3 +39,6 @@ function About() {
 }
 
 export default About
+
+
+

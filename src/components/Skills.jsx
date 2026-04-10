@@ -4,11 +4,11 @@
 function Skills() {
   // Array of skills - in React, we often work with arrays of data
   const skills = [
-    { name: 'Flutter', level: 90 },
-    { name: 'Node.js', level: 70 },
     { name: 'Laravel', level: 50 },
-    { name: 'HTML', level: 90 },
-    { name: 'CSS', level: 85 },
+    { name: 'Flutter', level: 90 },
+    { name: 'Tailwind CSS', level: 85 },
+    { name: 'Blade', level: 80 },
+    { name: 'Node.js', level: 70 },
     { name: 'JavaScript', level: 80 },
     { name: 'React', level: 75 },
     { name: 'Git', level: 90 },
@@ -47,3 +47,6 @@ function Skills() {
 }
 
 export default Skills
+
+
+

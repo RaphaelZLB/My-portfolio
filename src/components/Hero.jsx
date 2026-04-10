@@ -18,8 +18,8 @@ function Hero() {
   return (
     <section id="home" className="hero">
       <div className="hero-content">
-        <h1>{greeting} I'm a Software Developer</h1>
-        <p className="hero-subtitle">I build beautiful and functional software experiences, you will get to know me better as you scroll down</p>
+        <h1>{greeting} I'm a Full Stack & Mobile Developer</h1>
+        <p className="hero-subtitle">I build beautiful and functional software experiences, specializing in Flutter, Laravel. You will get to know me better as you scroll down.</p>
         {/* <button onClick={handleClick} className="cta-button">
           Change Greeting
         </button> */}
@@ -33,3 +33,6 @@ function Hero() {
 }
 
 export default Hero
+
+
+

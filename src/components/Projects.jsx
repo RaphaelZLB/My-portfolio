@@ -26,12 +26,28 @@ function Projects() {
   // Array of project objects
   const projects = [
     {
+      id: 4,
+      title: 'University Management System and Website',
+      description: 'A fully responsive university management system and website with a modern design and a user-friendly interface.',
+      technologies: ['Blade', 'Tailwind', 'Laravel'],
+      link: 'https://--.com',
+      github: 'https://github.com/RaphaelZLB'
+    },
+    {
+      id: 5,
+      title: 'Oxygen Gym&Spa Hazmiyeh',
+      description: 'Gym managment system',
+      technologies: ['Blade', 'Tailwind', 'Laravel'],
+      link: 'https://--.com',
+      github: 'https://github.com/RaphaelZLB'
+    },
+    {
       id: 1,
       title: 'E-Commerce Website',
       description: 'A fully responsive e-commerce platform with shopping cart functionality.',
       technologies: ['React', 'CSS', 'JavaScript'],
       link: 'https://example.com',
-      github: 'https://github.com/example'
+      github: 'https://github.com/RaphaelZLB'
     },
     {
       id: 2,
@@ -39,7 +55,7 @@ function Projects() {
       description: 'Real-time weather information using API integration.',
       technologies: ['React', 'API', 'CSS'],
       link: 'https://example.com',
-      github: 'https://github.com/example'
+      github: 'https://github.com/RaphaelZLB'
     },
     {
       id: 3,
@@ -47,7 +63,7 @@ function Projects() {
       description: 'A productivity app to organize and track daily tasks.',
       technologies: ['React', 'LocalStorage', 'CSS'],
       link: null, // Some projects might not have a live demo
-      github: 'https://github.com/example'
+      github: 'https://github.com/RaphaelZLB'
     }
   ]
 
@@ -78,3 +94,6 @@ function Projects() {
 }
 
 export default Projects
+
+
+
